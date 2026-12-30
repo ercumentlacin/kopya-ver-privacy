@@ -9,7 +9,7 @@ Last updated: 30 December 2026
 Kopya Ver ("the game") is a free iPhone game by Ercüment Lacin ("we"), who is the data controller for the processing described here. This page says what data the game and the services it uses handle, why, on what legal basis, and what your rights are. [Türkçe sürüm aşağıdadır.](#kopya-ver-gizlilik-politikası)
 
 ## 1. What stays on your device
-Your scores, settings, purchase state and a log of your runs (time, score, duration, how the run ended) are stored on your device. The log leaves your device only if you share it yourself with "Sonucu gönder". The game has no accounts and no servers of ours.
+Your scores, settings, purchase state and a log of your runs (time, score, duration, how the run ended) are stored on your device. The game does not send this log to anyone. In TestFlight versions before 1.0 (23) you can share it yourself with "Sonucu gönder". The game has no accounts and no servers of ours.
 
 **Photos and drawings:** If you put a photo or a drawing on your paper, the picture is stored only on your device. We do not receive it. You can bring the original paper back at any time. The camera is used only when you take a photo.
 
@@ -55,7 +55,7 @@ Son güncelleme: 30 Aralık 2026
 Kopya Ver ("oyun"), Ercüment Lacin'in ("biz") ücretsiz iPhone oyunudur. Burada anlatılan işlemelerin veri sorumlusu Ercüment Lacin'dir. Bu sayfa, oyunun ve kullandığı hizmetlerin hangi verileri, neden ve hangi hukuki sebeple işlediğini ve haklarınızı anlatır.
 
 ## 1. Cihazınızda kalanlar
-Puanlarınız, ayarlarınız, satın alma durumunuz ve koşularınızın kaydı (zaman, puan, süre, koşunun nasıl bittiği) cihazınızda saklanır. Kayıt, yalnız siz "Sonucu gönder" ile paylaşırsanız cihazınızdan çıkar. Oyunda hesap yoktur, bize ait bir sunucu da yoktur.
+Puanlarınız, ayarlarınız, satın alma durumunuz ve koşularınızın kaydı (zaman, puan, süre, koşunun nasıl bittiği) cihazınızda saklanır. Oyun bu kaydı kimseye göndermez. 1.0 (23) öncesindeki TestFlight sürümlerinde kaydı "Sonucu gönder" ile kendiniz paylaşabilirsiniz. Oyunda hesap yoktur, bize ait bir sunucu da yoktur.
 
 **Fotoğraf ve çizimler:** Kâğıdınıza fotoğraf veya çizim koyarsanız resim yalnız cihazınızda saklanır, bize gelmez. İstediğiniz zaman eski kâğıda dönebilirsiniz. Kamera yalnız fotoğraf çektiğinizde kullanılır.
 
