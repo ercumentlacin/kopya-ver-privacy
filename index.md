@@ -29,7 +29,7 @@ Google AdMob shows the ads, and Google User Messaging Platform stores your ad co
 We do not collect your name, email address, contacts or precise location.
 
 ## 4. Ads
-There are two kinds of ads: a rewarded ad, shown when you choose to continue a run, and a full-screen ad that can appear between runs. The "Reklamları kaldır" purchase removes both. In the European Economic Area, the United Kingdom and Switzerland, Google's consent form is shown before ads; you can change your choice later in the game's settings. Google's policy: https://policies.google.com/technologies/partner-sites
+There are two kinds of ads: a rewarded ad, shown when you choose to continue a run, and a full-screen ad that can appear between runs. The "Reklamsız" purchase removes both. In the European Economic Area, the United Kingdom and Switzerland, Google's consent form is shown before ads; you can change your choice later in the game's settings. Google's policy: https://policies.google.com/technologies/partner-sites
 
 ## 5. Transfers abroad and retention
 These services are provided by Google and Apple, and data may be processed on servers abroad, including in the USA. Google keeps ad data according to its own retention policies: https://policies.google.com/privacy
@@ -75,7 +75,7 @@ Reklamları Google AdMob gösterir, reklam onayı seçiminizi Google User Messag
 Adınızı, e-posta adresinizi, kişilerinizi veya kesin konumunuzu toplamayız.
 
 ## 4. Reklamlar
-İki tür reklam vardır: koşuya devam etmeyi seçtiğinizde çıkan ödüllü reklam ve koşular arasında çıkabilen tam ekran reklam. "Reklamları kaldır" satın alımı ikisini de kaldırır. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamlardan önce Google'ın onay formu gösterilir; seçiminizi sonra oyunun ayarlarından değiştirebilirsiniz. Google'ın politikası: https://policies.google.com/technologies/partner-sites
+İki tür reklam vardır: koşuya devam etmeyi seçtiğinizde çıkan ödüllü reklam ve koşular arasında çıkabilen tam ekran reklam. "Reklamsız" satın alımı ikisini de kaldırır. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamlardan önce Google'ın onay formu gösterilir; seçiminizi sonra oyunun ayarlarından değiştirebilirsiniz. Google'ın politikası: https://policies.google.com/technologies/partner-sites
 
 ## 5. Yurt dışına aktarım ve saklama
 Bu hizmetleri Google ve Apple sağlar; veriler ABD dahil yurt dışındaki sunucularda işlenebilir. Google reklam verilerini kendi saklama politikalarına göre tutar: https://policies.google.com/privacy
